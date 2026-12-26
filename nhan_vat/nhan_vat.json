@@ -1,0 +1,109 @@
+{
+ "nu_ao_hong_toc_vang": {
+  "top": "#c77f8f",
+  "hair": "#d9b36a",
+  "long": 1
+ },
+ "nu_toc_vang_2": {
+  "top": "#8fa9c9",
+  "hair": "#c9a35c",
+  "long": 1
+ },
+ "nu_toc_den": {
+  "top": "#b98a4e",
+  "hair": "#3a2418",
+  "long": 1
+ },
+ "nam_sinh_vien": {
+  "top": "#5a7d5f",
+  "hair": "#7a5230"
+ },
+ "nu_do_ngu_xanh": {
+  "top": "#7f86a8",
+  "hair": "#b98d55",
+  "long": 1,
+  "bot": "#6a7088"
+ },
+ "nu_o_nha": {
+  "top": "#9a7fb0",
+  "hair": "#8a5a34",
+  "long": 1
+ },
+ "nguoi_bi_an_ao_den": {
+  "top": "#0c0c0f",
+  "bot": "#0a0a0c",
+  "mask": 1,
+  "hood": 1,
+  "glove": 1
+ },
+ "canh_sat": {
+  "top": "#1d2740",
+  "bot": "#1a1f2e",
+  "hair": "#2b2019"
+ },
+ "dac_vu_do_den": {
+  "top": "#161a22",
+  "bot": "#161a22",
+  "hair": "#111",
+  "glove": 1
+ },
+ "dieu_tra_vien": {
+  "top": "#4a4238",
+  "hair": "#2b1d14"
+ },
+ "ky_thuat_vien_giam_dinh": {
+  "top": "#eef2f5",
+  "bot": "#3a4450",
+  "hair": "#2b1d14",
+  "glove": 1
+ },
+ "ky_thuat_vien_do_bao_ho": {
+  "top": "#e8edf2",
+  "bot": "#e8edf2",
+  "hair": "#222",
+  "glove": 1
+ },
+ "tham_phan": {
+  "top": "#0c0c10",
+  "bot": "#0c0c10",
+  "hair": "#9a9a9a"
+ },
+ "luat_su": {
+  "top": "#2a3440",
+  "hair": "#6b4a2a"
+ },
+ "cong_to_vien": {
+  "top": "#2a2f3a",
+  "hair": "#4a3020"
+ },
+ "bi_cao_do_cam": {
+  "top": "#c2662c",
+  "bot": "#c2662c",
+  "hair": "#1d1512"
+ },
+ "nguoi_giao_hang": {
+  "top": "#b8442c",
+  "hair": "#222"
+ },
+ "dau_bep": {
+  "top": "#f0f0f0",
+  "hair": "#1c1410"
+ },
+ "nghien_cuu_sinh": {
+  "top": "#2b3038",
+  "hair": "#1d1512"
+ },
+ "sinh_vien_nam": {
+  "top": "#5070a8",
+  "hair": "#6b4a2a"
+ },
+ "sinh_vien_nu": {
+  "top": "#a85050",
+  "hair": "#c9a35c",
+  "long": 1
+ },
+ "bong_nguoi_phat_sang": {
+  "glow": "#7ec4ff",
+  "gi": 0.6
+ }
+}
