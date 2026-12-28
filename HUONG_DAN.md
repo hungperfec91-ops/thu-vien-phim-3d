@@ -21,3 +21,8 @@ Mở phiên Claude mới kèm kho này và nói: "dùng thư viện này để d
 - Nhân vật được đặt tên chung, không gắn với người thật, để dùng cho phim khác.
 - Khi dùng ảnh tulip phải ghi nguồn (CC BY 2.0). Xem `NGUON_BAN_QUYEN.txt`.
 - Kho này công khai nên không chứa nguyên văn kịch bản, lời đọc và ảnh chụp hồ sơ; bản đầy đủ nằm trong `thu_vien_phim.zip`. Cảnh `doc` trong `shots.js` vì thế hiện nền trống.
+
+## Chuyển động thu sẵn
+- `bo_nhan_vat/chuyen_dong.js` gắn động tác thu sẵn (đi, chạy, đánh nhau, ngã, bị trói, sợ hãi…) lên `person()`, thay cho `pose()` khi cần cử động thật. Cách dùng ghi ở đầu file.
+- Dữ liệu 754 động tác **không nằm trong kho này** vì là tài sản có giấy phép, mà kho thì công khai. Trong dự án Claude của chủ kho, dữ liệu ở `/mnt/project-files/kho_3d/chuyen_dong/`: đọc `HUONG_DAN.md` và `DANH_MUC.md` ở đó.
+- Không commit file `.uasset`, `.fbx`, `.glb` hay `.json` chuyển động vào đây.
